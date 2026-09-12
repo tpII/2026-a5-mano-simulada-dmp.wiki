@@ -1,1 +1,49 @@
-Welcome to the 2026-a5-mano-simulada-dmp wiki!
+# Bitácora de Proyecto: Mano simulada con DMP
+
+**Período:** 27 de agosto – 12 de septiembre
+
+---
+
+### Agosto
+
+* **27/08 - Asignación y definición de alcances**
+  * Primera reunión con el docente a cargo tras la asignación del proyecto.
+  * Se establecieron los objetivos generales, los requerimientos funcionales y no funcionales, y los alcances de la propuesta de investigación.
+
+* **28/08 al 02/09 - Investigación preliminar y estado del arte**
+  * Revisión bibliográfica sobre el *gyro drift* basándonos en artículos de referencia (ej. *Industrial Monitors Direct*).
+  * Estudio teórico sobre procesamiento de datos inerciales, funcionamiento del Digital Motion Processor (DMP) y métodos matemáticos para filtros de orientación (filtro complementario y filtro de Kalman).
+
+---
+
+### Septiembre
+
+* **03/09 - Consulta técnica y cambio de hardware**
+  * Reunión de seguimiento con el docente.
+  * **Decisión técnica:** Se resolvió sustituir el sensor MPU6050 por el modelo MPU9250 para aprovechar su magnetómetro y obtener una referencia absoluta en el eje *yaw*, mejorando la corrección del *drift*.
+  * Definición del cronograma de entregas.
+
+* **04/09 al 07/09 - Redacción del plan de proyecto**
+  * Elaboración de la estructura del documento oficial.
+  * Redacción de la introducción, objetivos, funcionalidad requerida y esquema gráfico general del sistema (hardware y software).
+
+* **08/09 - Análisis de requerimientos eléctricos**
+  * Consulta de *datasheets* del ESP32-WROOM-32 y del módulo MPU9250.
+  * Documentación de los consumos de corriente (CPU, Wi-Fi a 1 Mbps, operación de sensores).
+  * Definición de uso de capacitores de desacople (0,1 µF y 10 nF) sugeridos por el fabricante.
+
+* **09/09 - Presupuesto y requerimientos de hardware**
+  * Búsqueda de proveedores y cotización de componentes.
+  * Confección de la tabla de requerimientos y costos referenciales (ESP32, GY-9250, guante, cables, etc.).
+
+* **10/09 - Revisión del borrador con el docente**
+  * Presentación del documento preliminar.
+  * **Requerimientos pendientes identificados:**
+    * Desarrollar el diagrama de flujo del software (ESP32 e Interfaz).
+    * Diseñar un *mockup* de la interfaz gráfica.
+    * Elaborar un diagrama de Gantt para el cronograma de tareas.
+
+* **11/09 al 12/09 - Correcciones y material complementario**
+  * Implementación de las correcciones solicitadas en el documento.
+  * Elaboración del diagrama de flujo lógico y diagramas de bloques.
+  * Armado de la presentación para la exposición del avance del proyecto.
