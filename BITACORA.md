@@ -1,7 +1,5 @@
 # Bitácora de Proyecto: Mano simulada con DMP
 
-**Período:** 27 de agosto – 12 de septiembre
-
 ---
 
 ### Agosto
@@ -10,8 +8,8 @@
   * Primera reunión con el docente a cargo tras la asignación del proyecto.
   * Se establecieron los objetivos generales, los requerimientos funcionales y no funcionales, y los alcances de la propuesta de investigación.
 
-* **28/08 al 02/09 - Investigación preliminar y estado del arte**
-  * Revisión bibliográfica sobre el *gyro drift* basándonos en artículos de referencia (ej. *Industrial Monitors Direct*).
+* **28/08 al 02/09 - Investigación**
+  * Revisión bibliográfica sobre el *gyro drift* basándonos en el artículo de referencia ([link](https://industrialmonitordirect.com/es/blogs/knowledgebase/mpu6050-gyro-drift-fix-dmp-kalman-filter-and-i2cdevlib-setup?srsltid=AfmBOop7fqvVelP-8bdRys)).
   * Estudio teórico sobre procesamiento de datos inerciales, funcionamiento del Digital Motion Processor (DMP) y métodos matemáticos para filtros de orientación (filtro complementario y filtro de Kalman).
 
 ---
@@ -21,13 +19,13 @@
 * **03/09 - Consulta técnica y cambio de hardware**
   * Reunión de seguimiento con el docente.
   * **Decisión técnica:** Se resolvió sustituir el sensor MPU6050 por el modelo MPU9250 para aprovechar su magnetómetro y obtener una referencia absoluta en el eje *yaw*, mejorando la corrección del *drift*.
-  * Definición del cronograma de entregas.
+  * Definición del cronograma de avances.
 
 * **04/09 al 07/09 - Redacción del plan de proyecto**
   * Elaboración de la estructura del documento oficial.
   * Redacción de la introducción, objetivos, funcionalidad requerida y esquema gráfico general del sistema (hardware y software).
 
-* **08/09 - Análisis de requerimientos eléctricos**
+* **08/09 - Análisis de requerimientos de alimentación**
   * Consulta de *datasheets* del ESP32-WROOM-32 y del módulo MPU9250.
   * Documentación de los consumos de corriente (CPU, Wi-Fi a 1 Mbps, operación de sensores).
   * Definición de uso de capacitores de desacople (0,1 µF y 10 nF) sugeridos por el fabricante.
