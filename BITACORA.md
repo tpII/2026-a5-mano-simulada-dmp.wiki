@@ -45,3 +45,8 @@
   * Implementación de las correcciones solicitadas en el documento.
   * Elaboración del diagrama de flujo lógico y diagramas de bloques.
   * Armado de la presentación para la exposición del avance del proyecto.
+
+* **13/09 - Entrega del plan de proyecto**
+
+  * Entrega del plan de proyecto completo, incorporando las correcciones y los requerimientos solicitados durante las revisiones con el docente.
+  * Presentación del avance del proyecto y de la propuesta de investigación.
