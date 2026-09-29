@@ -50,3 +50,12 @@
 
   * Entrega del plan de proyecto completo, incorporando las correcciones y los requerimientos solicitados durante las revisiones con el docente.
   * Presentación del avance del proyecto y de la propuesta de investigación.
+
+* **26/09 al 29/09 - Implementación de comunicaciones**
+
+  * Configuración del **Access Point (AP)** en el ESP32 para establecer la comunicación inalámbrica con la computadora.
+  * Inicio de las pruebas de comunicación mediante **I2C**.
+  * Realización de pruebas iniciales para verificar la configuración y el funcionamiento del protocolo I2C con un ESP32 configurado como slave.
+  * Durante las pruebas se detectó un error **ESP_FAIL**.
+  * Se dejó prevista la finalización de las pruebas de comunicación I2C una vez que se disponga del **MPU9250**.
+
