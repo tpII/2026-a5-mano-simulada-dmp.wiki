@@ -59,3 +59,11 @@
   * Durante las pruebas se detectó un error **ESP_FAIL**.
   * Se dejó prevista la finalización de las pruebas de comunicación I2C una vez que se disponga del **MPU9250**.
 
+### Octubre
+
+* **01/10 - Adaptación de código y montaje físico**
+
+  * Se modificó el código del proyecto para adaptarlo a la lógica del sensor físico (MPU9250), el cual ya se encuentra disponible para su uso.
+  * Se montó el circuito correspondiente para establecer la conexión física entre el ESP32 y el sensor.
+  * No fue posible realizar las pruebas de funcionamiento debido a un inconveniente técnico girar los pines de conexión, lo que impidió finalizar el montaje correcto del hardware.
+
