@@ -67,3 +67,16 @@
   * Se montó el circuito correspondiente para establecer la conexión física entre el ESP32 y el sensor.
   * No fue posible realizar las pruebas de funcionamiento debido a un inconveniente técnico girar los pines de conexión, lo que impidió finalizar el montaje correcto del hardware.
 
+* **08/10 - Intentos de comunicación con el MPU9250**
+
+Se conectó el sensor de la siguiente manera:\
+VCC a 3V3\
+GND a GND\
+SCL a D22 con pull up de 4,7k\
+SDA a D21 con pull up de 4,7k\
+AD0 a GND
+
+No se logró recibir información del sensor. Se detectaron los siguientes problemas que pueden ser de ayuda en futuros diagnósticos:
+  * Al conectar el pin NCS del sensor a 3V3 (en alto selecciona I2C, en bajo SPI), el ESP falla y la computadora deja de reconocer el puerto (tanto en Windows como en Linux)
+  * Al conectar SCL o SDA a su respectivo pin D21/D22 este pasa a medir 0 automáticamente.
+
